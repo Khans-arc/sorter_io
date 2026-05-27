@@ -1,4 +1,4 @@
-# CleanSweep
+# Sorter IO
 
 Background desktop automation utility for intelligent file organization on Linux.
 
